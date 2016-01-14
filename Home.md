@@ -1,12 +1,9 @@
-Welcome to the phylotastic wiki!
+# Welcome to the phylotastic wiki!
 
-Resources
-* [Meeting notes](https://docs.google.com/document/d/1mgal-qCKOlGGrHC0EsEve2KzxP_LCy_q2Y2_ytOeM6c)
-* [public chat room (gitter)](https://gitter.im/phylotastic/phylotastic)
-* [[GoalsMilestones]]
-* [[PlansReposProducts]]
-* [[WeeklyBullets]]
-
-
-
+## Resources
+* [Meeting notes](https://docs.google.com/document/d/1mgal-qCKOlGGrHC0EsEve2KzxP_LCy_q2Y2_ytOeM6c) - where we keep notes on weekly management and all-hands meetings
+* [public chat room (gitter)](https://gitter.im/phylotastic/phylotastic) - open channel of project communication
+* [[GoalsMilestones]] - goals and milestones for the next 6 months 
+* [[PlansReposProducts]] - links to plans and other resources for products in development
+* [[WeeklyBullets]] - where to put your weekly bullet points
 
