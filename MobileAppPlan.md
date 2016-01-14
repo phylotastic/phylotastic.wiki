@@ -36,3 +36,12 @@ When a set of species has been collected, one could
 * to improve OCR, the app should use a reference line or box like the cross-hairs on a camera. The user aims the camera so that the name to be captured appears in the box (or above the reference line).  For an example, check out how OSX Preview uses the built-in webcam to capture a signature for a PDF. 
 * ideas for clever names go here: 
    *  
+
+## Development plan 
+
+1. Develop initial version at NMSU on Android
+2. Port to IOS 
+3. Share with other team members 
+   * test dissemination of app on Android and IOS platforms
+   * test use of app in museums or zoos 
+4. Share more broadly with alpha testers (project consultants, colleagues)
