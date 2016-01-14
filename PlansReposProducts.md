@@ -24,8 +24,8 @@
 * Personnel: Thanh, Enrico
 * Fun stuff (stories, images, etc)
 * Plans, strategies, and designs 
-   * [[MobileAppPlan][Mobile app development plan]]
-   * [[SpeciesViewMockup][species view (early mockup)]] 
+   * [[MobileAppPlan]]
+   * [[SpeciesViewMockup]] 
       
 ## Name mapper
 * Overview: Choose how input names will map to validated taxon names. 
