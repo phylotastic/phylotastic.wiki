@@ -13,6 +13,9 @@ Please add a few bullet points to describe what you did this week
 * Enrico
 * Thanh
 * Van
+   * initialized phylotastic portal.
+   * construct database for phylotastic portal.
+   * applied test driven development and tried a Cucumber tutorial.
 
 ## Week of January 7 to 13, 2016
 * Abu Saleh
