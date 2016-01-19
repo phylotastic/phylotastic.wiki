@@ -26,8 +26,9 @@
    * Perl, Java, Python, possibly look at Galaxy, or R
 * taxon match processor (Feb 5) - Dail, Arlin, Dima, Van, Enrico
 (GNRD, OT, iPlant all have scores)
-   * automatic version with rules 
-   * interactive version ( as per TreeBASE or OT curator interface)
+   * interactive version (as per TreeBASE or OT curator interface)
+      * Dail: initial version of requirements, workflow, and UI mockup by Jan 22
+   * automatic version with rules 2
 * initial implementation of generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
    * implementation
    * bring consultants on board
