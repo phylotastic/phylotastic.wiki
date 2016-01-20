@@ -11,6 +11,12 @@ Please add a few bullet points to describe what you did this week
 * Dail
 * Dima
 * Enrico
+   * Purchased server - machine is in and will be installed today or tomorrow 
+   * First team meeting of the semester; discussed goals and assigned leaders to different tasks
+      * Van will coordinate the portal 
+      * Thanh will complete the App (we will get him Apple Developer code today or tomorrow); Thanh will lead the ontology/service description research
+      * Abu will lead the service registry and administer the server
+   * Team will explore three testing tools and provide a presentation to the rest of the team by next week
 * Thanh
 * Van
    * initialized phylotastic portal.
