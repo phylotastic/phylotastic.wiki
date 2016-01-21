@@ -18,6 +18,12 @@ Please add a few bullet points to describe what you did this week
       * Abu will lead the service registry and administer the server
    * Team will explore three testing tools and provide a presentation to the rest of the team by next week
 * Thanh
+  * Register Apple Developer - DONE. Our Apple Developer certification is expired Jan 21, 2017
+  * First meeting Spring Semester : 
+      * Complete OCR and QR Code Android Application. Provide APK file for Android (DONE) 
+      * Continue working on Semantics Web Services Compositions research (Ontology,Automatic WorkFlow...)
+  * Prepare presentation slide for Travis CI Testing framework
+  * Prepare presentation slide for Jenkins + Robot Framework (Automatically build and test)   
 * Van
    * initialized phylotastic portal.
    * construct database for phylotastic portal.
