@@ -4,9 +4,9 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of January 14 to 20, 2016
 * Abu Saleh
-1. Implemented a service to retrieve all species from a taxon name.
-2. Attended the first weekly meeting of the Spring semester and discussed goals. 
-3. Started exploring Capybara testing framework.
+  - Implemented a service to retrieve all species from a taxon name.
+  - Attended the first weekly meeting of the Spring semester and discussed goals. 
+  - Started exploring Capybara testing framework.
 * Arlin
    * first draft of [outreach plan](https://github.com/phylotastic/phylotastic/blob/master/outreach/outreach_strategy.md)
    * created [wiki for project management](https://github.com/phylotastic/phylotastic/wiki).  This involved adding some files (e.g. mockups that previously were in a ppt file), creating some new content, and reorganizing some existing content.  Comments are welcome. 
@@ -35,8 +35,8 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of January 7 to 13, 2016
 * Abu Saleh
-1. Met with Van to discuss the Web UI and distributing tasks between us.
-2. Started exploring options for implementing a service to get all species from a taxon name.  
+  - Met with Van to discuss the Web UI and distributing tasks between us.
+  - Started exploring options for implementing a service to get all species from a taxon name.  
 * Arlin
    * met with Dail to discuss examples of taxon lists 
    * met with Dail to discuss his priorities for 1st quarter of 2016
