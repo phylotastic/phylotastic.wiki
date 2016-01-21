@@ -21,6 +21,7 @@ Please add a few bullet points to describe what you did this week
   * Register Apple Developer - DONE. Our Apple Developer certification is expired Jan 21, 2017
   * First meeting Spring Semester : 
       * Complete OCR and QR Code Android Application. Provide APK file for Android (DONE) 
+      * Continue working OCR and QR Code iOS Application. 
       * Continue working on Semantics Web Services Compositions research (Ontology,Automatic WorkFlow...)
   * Prepare presentation slide for Travis CI Testing framework
   * Prepare presentation slide for Jenkins + Robot Framework (Automatically build and test)   
