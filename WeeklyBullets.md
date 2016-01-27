@@ -2,6 +2,23 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of January 21 to 27, 2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+   * Developing OCR and QR Code iOS Application. 
+   * Continue working on Semantics Web Services Compositions research.
+     * Reading paper :  An Agent-Based Domain Specific Framework for Rapid Prototyping of Applications in Evolutionary Biology
+     * Reading paper : Answer Set Programming for the Semantic Web - Thomas Eiter
+     * Do some researches about CDAO and How to query from CDAO OWL to build Logic file
+   * Complete presentation slide for Travis CI Testing framework
+   * Complete presentation slide for Jenkins + Robot Framework (Automatically build and test)   
+* Van
+
 ## Week of January 14 to 20, 2016
 * Abu Saleh
   - Implemented a service to retrieve all species from a taxon name.
