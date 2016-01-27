@@ -16,7 +16,8 @@ Please add a few bullet points to describe what you did this week
      * Reading paper : Answer Set Programming for the Semantic Web - Thomas Eiter
      * Do some researches about CDAO and How to query from CDAO OWL to build Logic file
    * Complete presentation slide for Travis CI Testing framework
-   * Complete presentation slide for Jenkins + Robot Framework (Automatically build and test)   
+   * Complete presentation slide for Jenkins + Robot Framework (Automatically build and test)
+   * Install and deploy our services (WS Registry and WS components) from OLD server to NEW with Abu Saleh  
 * Van
 
 ## Week of January 14 to 20, 2016
