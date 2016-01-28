@@ -5,6 +5,8 @@ Please add a few bullet points to describe what you did this week
 ## Week of January 21 to 27, 2016
 * Abu Saleh
 * Arlin
+   * last week, Dail and I discussed the design process for the taxonomy matcher 
+   * I was out Monday through Wednesday due to snowpocalypse. 
 * Brian
    * Updated DateLife to use newer `rotl` version. Now pulls in ~97 chronograms from OpenTree.
    * Stores citation info for the relevant trees.
