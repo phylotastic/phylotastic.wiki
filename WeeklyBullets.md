@@ -6,6 +6,10 @@ Please add a few bullet points to describe what you did this week
 * Abu Saleh
 * Arlin
 * Brian
+   * Updated DateLife to use newer `rotl` version. Now pulls in ~97 chronograms from OpenTree.
+   * Stores citation info for the relevant trees.
+   * Still need to add this to deployed code.
+   * Got a few suggestions for R pkgs to query github API across projects; could be useful for getting view of overall progress.
 * Dail
 * Dima
 * Enrico
