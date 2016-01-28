@@ -43,6 +43,9 @@ Please add a few bullet points to describe what you did this week
    * Complete presentation slide for Jenkins + Robot Framework (Automatically build and test)
    * Install and deploy our services (WS Registry and WS components) from OLD server to NEW with Abu Saleh  
 * Van
+   * prepare to share some thoughts about Cucumber testing framework
+   * develop database for portal
+   * create more pages as design by Prof. Arlin
 
 ## Week of January 14 to 20, 2016
 * Abu Saleh
