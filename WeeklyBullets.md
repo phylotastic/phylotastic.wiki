@@ -1,6 +1,18 @@
 # Weekly bullet points
 
 Please add a few bullet points to describe what you did this week
+## Week of January 28 to Feb 3$, 2016
+* Abu Saleh     
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+   * Receive iPhone 5S for deployment and test from Dr Enrico
+   * Active iPhone 5S with Nano-sim
+   * Discuss with professors to find some good papers (shoud be read firstly) in Web Semantics 
+* Van
 
 ## Week of January 21 to 27, 2016
 * Abu Saleh
