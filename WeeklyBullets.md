@@ -7,6 +7,7 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
+  * Move of Global Names Index to Illinois
 * Enrico
 * Thanh
    * Receive iPhone 5S for deployment and test from Dr Enrico
