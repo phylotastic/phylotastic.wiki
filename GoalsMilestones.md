@@ -14,33 +14,66 @@
 
 ### Milestones for 1st quarter of 2016
 * Communication & outreach strategy (Jan 30) - Arlin
-   * how do we build up a community? 
-   * workshops and meetings
-   * publications (every app gets a pub)
-* Stand up registry (Jan 30) - Abu, Enrico
-   * new public server 
-   * documented API
-   * include all existing services 
-* Progress on design of ontology/notation/API for describing web services - Thanh, Enrico
+   * plan to cultivate community of testers & commenters
+   * plan to educate, stimulate use of API 
+   * plan to publicize project progress
+   * plan for publications to ensure professional credit
+* Services registry (Jan 30) - Abu, Enrico
+   * Move service registry to a NMSU-CS server
+   * Move all current services to the project server 
+   * Develop new services on the server
+   * Implement public API
+   * Set up portal 
+      * document API 
+      * document how to register new services 
+      * handle requests to register new services
+* Services ontology - Thanh, Enrico
+   * Develop ontology for description of web services
+   * explore how to use ontology for web discovery 
+   * explore how to use ontology for service composition 
+   * add to service registry and to APIs
+   * document 
 * library API implementation in at least one language (January 30) - Enrico
    * Perl, Java, Python, possibly look at Galaxy, or R
+   * what is the minimal workflow?  
 * taxon match processor (Feb 5) - Dail, Arlin, Dima, Van, Enrico
-(GNRD, OT, iPlant all have scores)
-   * interactive version (as per TreeBASE or OT curator interface)
-      * Dail: initial version of requirements, workflow, and UI mockup by Jan 22
-   * automatic version with rules 2
-* initial implementation of generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
-   * implementation
-   * bring consultants on board
+   * develop use-cases (Dail)
+   * design interactive version (Dail)
+   * implement and test interactive version 
+   * design rules and evaluate interactively 
+   * design automatic system 
+   * implement automatic ssytem
+* generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
+   * initial design and mockup (Arlin)
+   * initial implementation (Van)
+      * extract names from source
+      * tree retrieval
+      * tree display
+      * output features 
+   * build out features 
+      * name matching with user approve-delete
+      * taxon sampling 
+      * gallery features 
+   * improve usability (about, FAQ, feedback, videos)
 * broad suite of tests (March 1)
    * black-box tests of accuracy
    * tests for edge cases, errors, exceptions and special conditions
    * tests for metadata and informative error messages
    * tests of speed and capacity load testing (jmeter)
    * regular uptime tests-- build up history on each registered service
+* mobile app 
+   * initial implementation in Android and iOS
+   * initial team testing 
+      * capacity to distribute app
+      * functional testing in museums and zoos
 
 ### Milestones for 2nd quarter of 2016
+* generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
+   * bring consultants on board for evaluation and redesign
+
 * controller that implements automated planning (June 1)
-* (milestone for mobile app)
+* mobile app
+   * bring in consultants for more ideas 
+
 * (milestone for web UI)
 * (milestone for manuscript)
