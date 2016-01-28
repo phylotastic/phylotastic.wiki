@@ -5,7 +5,7 @@ Please add a few bullet points to describe what you did this week
 ## Week of January 21 to 27, 2016
 * Abu Saleh
    - Installed OS (Ubuntu Server 14.04) and necessary software on the new server machine.
-   - Collaborated with Thanh to move the Web Services, Registry and other components from the Old server to New server.
+   - Collaborated with Thanh to move the Web Services, Registry and other components from the Old server to the New server.
    - Finished exploring Capybara testing tool and prepared a small presentation outlining the pros and cons of the tool.
    - Prepared a small demo test to see how Capybara testing works.
    - Still working on a service for obtaining species list based on geographical regions (country).
