@@ -4,6 +4,12 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of January 21 to 27, 2016
 * Abu Saleh
+   - Installed OS (Ubuntu Server 14.04) and necessary software on the new server machine.
+   - Collaborated with Thanh to move the Web Services, Registry and other components from the Old server to New server.
+   - Finished exploring Capybara testing tool and prepared a small presentation outlining the pros and cons of the tool.
+   - Prepared a small demo test to see how Capybara testing works.
+   - Still working on a service for obtaining species list based on geographical regions (country).
+   - Need to configure some settings in the New server machine and test the web services.      
 * Arlin
    * last week, Dail and I discussed the design process for the taxonomy matcher 
    * I was out Monday through Wednesday due to snowpocalypse. 
