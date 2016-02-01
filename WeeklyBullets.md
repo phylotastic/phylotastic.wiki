@@ -1,7 +1,7 @@
 # Weekly bullet points
 
 Please add a few bullet points to describe what you did this week
-## Week of January 28 to Feb 3$, 2016
+## Week of January 28 to Feb 3, 2016
 * Abu Saleh     
 * Arlin
 * Brian
@@ -12,7 +12,18 @@ Please add a few bullet points to describe what you did this week
 * Thanh
    * Receive iPhone 5S for deployment and test from Dr Enrico
    * Active iPhone 5S with Nano-sim
-   * Discuss with professors to find some good papers (shoud be read firstly) in Web Semantics 
+   * Discuss with professors to find some good papers (shoud be read firstly) in Web Semantics
+   * Developing OCR iOS Application:
+     * Build iOS App User-Interface 
+     * Build iOS App USer-Activities
+     * Build Function to get Text from Image (Photos Library)
+     * Build Function to get Text from Camera
+     * Build Tree from Text by Web Services
+     * Display Tree by jsphylo and OneZoom libs
+   * Configure WSRegistry Server to listen in public port 8080
+   * Continue working on Semantics Web Services Compositions research.
+     * Reading paper : Automated discovery, interaction and composition of Semantic Web services
+     * Reading paper : A Survey of Automated Web Service Composition Methods
 * Van
 
 ## Week of January 21 to 27, 2016
