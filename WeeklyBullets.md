@@ -25,6 +25,10 @@ Please add a few bullet points to describe what you did this week
      * Reading paper : Automated discovery, interaction and composition of Semantic Web services
      * Reading paper : A Survey of Automated Web Service Composition Methods
 * Van
+   * Add file management for models in Rails so user can upload pdf, text, doc or xsl file
+   * Create a basic header and footer
+   * Integrate background job processing
+   * Integrate push notification from browser to desktop
 
 ## Week of January 21 to 27, 2016
 * Abu Saleh
