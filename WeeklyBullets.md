@@ -2,7 +2,11 @@
 
 Please add a few bullet points to describe what you did this week
 ## Week of January 28 to Feb 3, 2016
-* Abu Saleh     
+* Abu Saleh
+  - Hosted the service to retrieve all species from a taxon name on our new server.
+  - Implemented a service for obtaining species list based on geographical regions (country) and hosted it in the    server. 
+  - Continue checking accessibility and functionality of existing web services in the new server.
+  - Started modifying some existing web services to add more functionality.   
 * Arlin
 * Brian
 * Dail
