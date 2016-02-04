@@ -19,14 +19,20 @@
    * plan to publicize project progress
    * plan for publications to ensure professional credit
 * Services registry (Jan 30) - Abu, Enrico
-   * Move service registry to a NMSU-CS server
-   * Move all current services to the project server 
-   * Develop new services on the server
-   * Implement public API
+   * ~~Move service registry to a NMSU-CS server~~
+   * ~~Move all current services to the project server~~
+   * ~~Develop new services on the server~~
+   * ~~Implement public API~~
    * Set up portal 
       * document API 
       * document how to register new services 
       * handle requests to register new services
+* New services we need for web UI and other applications - Abu Saleh
+   * ~~get species for taxon~~
+      * ~~get species from taxon & country~~ 
+   * species list server 
+   * ? a second name-extractor (other than GNRD)
+   * 
 * Services ontology - Thanh, Enrico
    * Develop ontology for description of web services
    * explore how to use ontology for web discovery 
@@ -42,9 +48,9 @@
    * implement and test interactive version 
    * design rules and evaluate interactively 
    * design automatic system 
-   * implement automatic ssytem
+   * implement automatic system
 * generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
-   * initial design and mockup (Arlin)
+   * ~~initial design and mockup (Arlin)~~
    * initial implementation (Van)
       * extract names from source
       * tree retrieval
@@ -63,6 +69,7 @@
    * regular uptime tests-- build up history on each registered service
 * mobile app 
    * initial implementation in Android and iOS
+      * accumulate list of species (incremental tree build)
    * initial team testing 
       * capacity to distribute app
       * functional testing in museums and zoos
