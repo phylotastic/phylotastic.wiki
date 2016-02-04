@@ -8,6 +8,7 @@ Please add a few bullet points to describe what you did this week
   - Continue checking accessibility and functionality of existing web services in the new server.
   - Started modifying some existing web services to add more functionality.   
 * Arlin
+  - worked with Dail to develop plan for gathering use cases 
 * Brian
   - Wrote script to pull issues from all phylotastic (shared on gitter)
   - Continued refactoring of DateLife: OToL chronograms now stored with metadata (authors, publication, curators)
