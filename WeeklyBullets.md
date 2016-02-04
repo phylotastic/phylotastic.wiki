@@ -9,6 +9,8 @@ Please add a few bullet points to describe what you did this week
   - Started modifying some existing web services to add more functionality.   
 * Arlin
 * Brian
+  - Wrote script to pull issues from all phylotastic (shared on gitter)
+  - Continued refactoring of DateLife: OToL chronograms now stored with metadata (authors, publication, curators)
 * Dail
 * Dima
   * Move of Global Names Index to Illinois
