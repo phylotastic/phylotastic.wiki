@@ -15,6 +15,7 @@ Please add a few bullet points to describe what you did this week
 * Dail
 * Dima
   * Move of Global Names Index to Illinois
+  * Paperwork to transfer GN grant
 * Enrico
 * Thanh
    * Receive iPhone 5S for deployment and test from Dr Enrico
