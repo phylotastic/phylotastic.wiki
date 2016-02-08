@@ -1,7 +1,7 @@
 # Weekly bullet points
 
 Please add a few bullet points to describe what you did this week
-## Week of January 28 to Feb 3, 2016
+## Week of Feb 4 to Feb 10, 2016
 * Abu Saleh
 * Arlin
 * Brian
