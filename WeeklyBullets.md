@@ -9,6 +9,7 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Upload iOS OCR project to github
 * Van
    
 ## Week of January 28 to Feb 3, 2016
