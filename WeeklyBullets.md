@@ -10,6 +10,10 @@ Please add a few bullet points to describe what you did this week
 * Enrico
 * Thanh
   * Upload iOS OCR project to github
+  * Continue working with iOS App
+    * Collect one or many images
+    * Integrated OneZoom lib to native code (more beautiful and more convenient)
+    * Distribute iOS app by TestFlight
 * Van
    
 ## Week of January 28 to Feb 3, 2016
