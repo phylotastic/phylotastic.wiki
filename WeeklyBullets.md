@@ -7,7 +7,7 @@ Please add a few bullet points to describe what you did this week
   - Modified TNRS services to provide taxon match report for the Web portal.
   - Reorganized URLs of Tree extraction service and TNRS services to group them based on functionality.
     + Created new WSDL files for the TNRS,Tree extraction services and registered those in the web service registry.
-  - Refined TNRS services and Tree extraction services to support REST API.
+  - Refined TNRS services and Tree extraction service to support REST API.
 * Arlin
 * Brian
 * Dail
