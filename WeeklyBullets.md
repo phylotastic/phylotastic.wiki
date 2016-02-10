@@ -11,9 +11,13 @@ Please add a few bullet points to describe what you did this week
 * Thanh
   * Upload iOS OCR project to github
   * Continue working with iOS App
-    * Collect one or many images
-    * Integrated OneZoom lib to native code (more beautiful and more convenient)
-    * Distribute iOS app by TestFlight
+    * Collect one or many images (In-progressive)
+    * Integrated OneZoom lib to native code (more beautiful and more convenient) (In-progressive)
+    * Distribute iOS app by TestFlight (In-progressive)
+  * Build Travis to test Python App (Done)
+  * Build Travis to test Web Service (In-progressive)
+  * Continue working on Semantics Web Services Compositions research.
+     * Reading paper : Web Services Composition : A decade's overview
 * Van
    
 ## Week of January 28 to Feb 3, 2016
