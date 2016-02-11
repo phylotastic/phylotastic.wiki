@@ -9,7 +9,7 @@ Please add a few bullet points to describe what you did this week
     + Created new WSDL files for the TNRS,Tree extraction services and registered those in the web service registry.
   - Refined TNRS services and Tree extraction service to support REST API.
 * Arlin
-* Brian
+* Brian [note I will miss the all hands meeting this week due to Darwin Day obligations]
   - Some refinements of congruifier code in Geiger to allow methods other than pathd8 (done for phylometh class, but is useful for datelife, too).
   - Following Abu Saleh's lead, talked to OToL about getting large trees. They can bump up the limit on max tree size, but there will be some trees that'll always be bigger than they want to serve via their API.
 * Dail
