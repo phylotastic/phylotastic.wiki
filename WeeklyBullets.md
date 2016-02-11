@@ -13,6 +13,9 @@ Please add a few bullet points to describe what you did this week
   - Some refinements of congruifier code in Geiger to allow methods other than pathd8 (done for phylometh class, but is useful for datelife, too).
   - Following Abu Saleh's lead, talked to OToL about getting large trees. They can bump up the limit on max tree size, but there will be some trees that'll always be bigger than they want to serve via their API.
 * Dail
+ * Added all trees available from _algae_ variations and groups.
+ * Wrote an e-mail to 50 researchers, educators, and government agents about the project and for more use cases.
+   * Will start small 15 to 20 min interviews with people Friday.
 * Dima
 * Enrico
 * Thanh
