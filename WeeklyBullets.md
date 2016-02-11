@@ -29,6 +29,10 @@ Please add a few bullet points to describe what you did this week
   * Continue working on Semantics Web Services Compositions research.
      * Reading paper : Web Services Composition : A decade's overview
 * Van
+  * Improve background job processing
+  * Combine background job and notification in tree construction for web page workflow (without any calls to outside services)
+  * Automatically inform user when tree construction is in specific stages like "extracted" information or "complete" instead of polling.
+  * Deploy to heroku but this demonstration cannot process tree because of the lack of Redis server
    
 ## Week of January 28 to Feb 3, 2016
 * Abu Saleh
