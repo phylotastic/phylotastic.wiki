@@ -17,6 +17,8 @@ Please add a few bullet points to describe what you did this week
  * Wrote an e-mail to 50 researchers, educators, and government agents about the project and for more use cases.
    * Will start small 15 to 20 min interviews with people Friday.
 * Dima
+   * Moving GN2 grant paperwork
+   * Setting up cluster for GN services at UI
 * Enrico
 * Thanh
   * Upload iOS OCR project to github
