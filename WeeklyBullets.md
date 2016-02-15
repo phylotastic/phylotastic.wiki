@@ -1,6 +1,27 @@
 # Weekly bullet points
 
 Please add a few bullet points to describe what you did this week
+
+## Week of Feb 11 to Feb 17, 2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+  * iOS View Tree Application
+    * Distribute iOS App via TestFlight
+    * Change Web Service Calling in iOS App to improve performance
+    * Change user interface iOS App to support incremental mode
+    * Developed incremental mode for pictures and trees
+  * Web Service Execution
+    * Receive require and issue from Abu
+    * Continue working on it to improve the ability to parse input parameter's complex Type
+  * Continue working on Semantics Web Services Compositions research.
+  * Build Travis Testing Tool
+* Van
+  
 ## Week of Feb 4 to Feb 10, 2016
 * Abu Saleh
   - Modified scientific name extraction service to reduce response time by ~10s.
