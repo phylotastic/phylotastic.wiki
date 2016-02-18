@@ -28,6 +28,10 @@ Please add a few bullet points to describe what you did this week
   * Continue working on Semantics Web Services Compositions research.
   * Build Travis Testing Tool
 * Van
+  * Developed name matching report
+  * Completed Select/Deselect species feature in tree getter
+  * Configured to deploy portal in NMSU server
+  * Started calling web service from portal
   
 ## Week of Feb 4 to Feb 10, 2016
 * Abu Saleh
