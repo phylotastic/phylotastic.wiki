@@ -4,7 +4,7 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of Feb 11 to Feb 17, 2016
 * Abu Saleh
-  - Created two documents related to web services:
+  - Created two documents (https://github.com/phylotastic/Phylotastic_WebService_Documentation/tree/master/ServiceDescription) related to web services:
     + One document describes the details of the web services.
     + Another document provides examples and sample codes to use the web services.
   - Installed Ruby, Rails, PostgreSQL and other necessary packages for hosting the web portal.
