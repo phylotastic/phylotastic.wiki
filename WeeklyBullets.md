@@ -6,6 +6,7 @@ Please add a few bullet points to describe what you did this week
 * Abu Saleh
 * Arlin
 * Brian
+  * No progress
 * Dail
 * Dima
 * Enrico
