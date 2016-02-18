@@ -1,6 +1,7 @@
 # Welcome to the phylotastic wiki!
 
 ## Resources
+* [Project-wide issue tracker (Waffle)](https://waffle.io/phylotastic/phylotastic) 
 * [Meeting notes](https://docs.google.com/document/d/1mgal-qCKOlGGrHC0EsEve2KzxP_LCy_q2Y2_ytOeM6c) - where we keep notes on weekly management and all-hands meetings
 * [public chat room (gitter)](https://gitter.im/phylotastic/phylotastic) - open channel of project communication
 * [[GoalsMilestones]] - goals and milestones for the next 6 months 
