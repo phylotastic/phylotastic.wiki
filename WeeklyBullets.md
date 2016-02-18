@@ -7,9 +7,9 @@ Please add a few bullet points to describe what you did this week
   - Created two documents (https://github.com/phylotastic/Phylotastic_WebService_Documentation/tree/master/ServiceDescription) related to web services:
     + One document describes the details of the web services.
     + Another document provides examples and sample codes to use the web services.
-  - Installed Ruby, Rails, PostgreSQL and other necessary packages for hosting the web portal.
+  - Installed Ruby, Rails, PostgreSQL and other necessary packages in NMSU Phylo server for hosting the web portal.
   - Fixed the error issue in Taxon to Species service.
-  - Designed a database schema for the list species server.  
+  - Designed a database schema for the species list server.  
 * Arlin
 * Brian
   * No progress
