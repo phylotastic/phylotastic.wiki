@@ -43,7 +43,7 @@
    * Perl, Java, Python, possibly look at Galaxy, or R
    * what is the minimal workflow?  
 * taxon match processor (Feb 5) - Dail, Arlin, Dima, Van, Enrico
-   * develop use-cases (Dail)
+   * ~~develop use-cases (Dail)~~
    * design interactive version (Dail)
    * implement and test interactive version 
    * design rules and evaluate interactively 
@@ -68,10 +68,10 @@
    * tests of speed and capacity load testing (jmeter)
    * regular uptime tests-- build up history on each registered service
 * mobile app 
-   * initial implementation in Android and iOS
-      * accumulate list of species (incremental tree build)
+   * ~~initial implementation in Android and iOS~~
+      * ~~accumulate list of species (incremental tree build)~~
    * initial team testing 
-      * capacity to distribute app
+      * ~~capacity to distribute app~~
       * functional testing in museums and zoos
 
 ### Milestones for 2nd quarter of 2016
