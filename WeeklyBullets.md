@@ -1,6 +1,30 @@
 # Weekly bullet points
 
+## Template (copy, don't delete) Week of Feb 18 to Feb 25, 2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 Please add a few bullet points to describe what you did this week
+
+## Week of Feb 18 to Feb 25, 2016
+* Abu Saleh
+* Arlin
+   * tested mobile app
+   * tested portal
+   * tried to run portal with redis and sidekiq
+   * discussed Abu Saleh's schema with Dail
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
 
 ## Week of Feb 11 to Feb 17, 2016
 * Abu Saleh
