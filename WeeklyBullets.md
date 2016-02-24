@@ -24,6 +24,11 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Testing OCR with Dail's images and documents
+  * Start searching about OCR Libraries (both Online and Offline)
+  * Select Google Cloud Vision API Engine to replace Tesseract OCR Engine in Phylotastic OCR iOS App
+  * Release new version mobile app (Dail tested already)
+  * Collaborate with Abu to solve problem : Why input "Pan paniscus" or "Aloe vera", there are no results for them.
 * Van
 
 ## Week of Feb 11 to Feb 17, 2016
