@@ -30,6 +30,7 @@ Please add a few bullet points to describe what you did this week
    * tried mobile app
 * Dail
 * Dima
+  * Organizing servers at Champaign: Current services will be based on Ubuntu/Chef/Docker. Got 12 machines with Ubuntu, set them with Chef, Sensu for monitoring, Sysopia for graphs. Moved GNI, Resolver, set replication of databases and monitoring of the databases. Continue now with moving GNRD.
 * Enrico
 * Thanh
   * Tested OCR accuracy with Dail's images and documents
