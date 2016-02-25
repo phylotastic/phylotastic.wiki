@@ -20,6 +20,7 @@ Please add a few bullet points to describe what you did this week
    * tried to run portal with redis and sidekiq
    * discussed Abu Saleh's schema with Dail
 * Brian
+   * tried mobile app
 * Dail
 * Dima
 * Enrico
