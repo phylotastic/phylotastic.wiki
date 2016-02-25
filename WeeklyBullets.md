@@ -25,6 +25,7 @@ Please add a few bullet points to describe what you did this week
    * tested portal
    * tried to run portal with redis and sidekiq
    * discussed Abu Saleh's schema with Dail
+   * finished outreach plan for first project year
 * Brian
    * tried mobile app
 * Dail
