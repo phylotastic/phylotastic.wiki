@@ -38,6 +38,9 @@ Please add a few bullet points to describe what you did this week
   * Released new version mobile app (Dail tested already)
   * Collaborated with Abu to solve problem : Why input "Pan paniscus" or "Aloe vera", there are no results for them.
 * Van
+  * Tree representation and interaction
+  * Pre-compiled list of species view
+  * Taxon getter view
 
 ## Week of Feb 11 to Feb 17, 2016
 * Abu Saleh
