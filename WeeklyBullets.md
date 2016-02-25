@@ -15,11 +15,11 @@ Please add a few bullet points to describe what you did this week
 ## Week of Feb 18 to Feb 25, 2016
 * Abu Saleh
   - Prepared two documents and one sample xml file related to Species List Server.
-     + SpeciesListArchiveGuide: A description about the structure of the archive file to upload species list.
-     + SpeciesListStandardTerms: A description about the standard column names for the data files to be uploaded.
+     + [SpeciesListArchiveGuide](https://github.com/phylotastic/Phylotastic_WebService_Documentation/blob/master/SpeciesListServer/SpeciesListArchiveGuide.md): A description about the structure of the archive file to upload species list.
+     + [SpeciesListStandardTerms](https://github.com/phylotastic/Phylotastic_WebService_Documentation/blob/master/SpeciesListServer/SpeciesListStandardTerms.md): A description about the standard column names for the data files to be uploaded.
   - Collaborated with Thanh in debugging the web service related issues for the Phylotastic mobile application.
   - Met with Van and discussed the calling procedure of web services from Phylotastic web portal.
-  - Started writing template modules for inserting and querying data on species list server.
+  - Started writing template module for connecting to the database of species list server.
 * Arlin
    * tested mobile app
    * tested portal
