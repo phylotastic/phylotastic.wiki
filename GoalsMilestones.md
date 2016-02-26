@@ -13,20 +13,20 @@
 #### By the end of 2016 
 
 ### Milestones for 1st quarter of 2016
-* Communication & outreach strategy (Jan 30) - Arlin
-   * plan to cultivate community of testers & commenters
-   * plan to educate, stimulate use of API 
-   * plan to publicize project progress
-   * plan for publications to ensure professional credit
-* Services registry (Jan 30) - Abu, Enrico
+* ~~Communication & outreach strategy  (Jan 30)~~  Arlin (Feb 24)
+   * ~~plan to cultivate community of testers & commenters~~
+   * ~~plan to educate, stimulate use of API ~~
+   * ~~plan to publicize project progress~~
+   * ~~plan for publications to ensure professional credit~~
+* ~~Services registry (Jan 30) ~~ Abu, Enrico  (Feb 24)
    * ~~Move service registry to a NMSU-CS server~~
    * ~~Move all current services to the project server~~
    * ~~Develop new services on the server~~
    * ~~Implement public API~~
-   * Set up portal 
-      * document API 
-      * document how to register new services 
-      * handle requests to register new services
+   * ~~Set up portal ~~
+      * ~~document API ~~ 
+      * ~~document how to register new services~~ (defer to Q2)
+      * ~~handle requests to register new services~~ (defer to Q2)
 * New services we need for web UI and other applications - Abu Saleh
    * ~~get species for taxon~~
       * ~~get species from taxon & country~~ 
@@ -77,6 +77,9 @@
 ### Milestones for 2nd quarter of 2016
 * generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
    * bring consultants on board for evaluation and redesign
+* Services registry - Abu, Enrico 
+   * document how to register new services
+   * handle requests to register new services
 
 * controller that implements automated planning (June 1)
 * mobile app
