@@ -78,7 +78,9 @@
 * generalized web UI 
    * get reliability up to 80 % for name extraction and tree acquisition 
    * bring consultants on board for evaluation and redesign
+   * improve embedded tree view
 * mobile app
+   * improve tree view
    * redesign with better workflow & user control 
    * share with alpha testers (Arlin has a list) 
 * add more services 
