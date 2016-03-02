@@ -75,15 +75,20 @@
       * functional testing in museums and zoos
 
 ### Milestones for 2nd quarter of 2016
-* generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
+* generalized web UI 
+   * get reliability up to 80 % for name extraction and tree acquisition 
    * bring consultants on board for evaluation and redesign
+* mobile app
+   * redesign with better workflow & user control 
+   * share with alpha testers (Arlin has a list) 
+* add more services 
+   * EOL image service (get image for species)
+   * species page-rank service 
+* controller that implements automated planning (June 1)
+
+### Milestones for the more distant future 
 * Services registry - Abu, Enrico 
    * document how to register new services
    * handle requests to register new services
 
-* controller that implements automated planning (June 1)
-* mobile app
-   * bring in consultants for more ideas 
-
-* (milestone for web UI)
 * (milestone for manuscript)
