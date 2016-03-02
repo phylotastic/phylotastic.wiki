@@ -1,5 +1,5 @@
 # Welcome to the phylotastic wiki!
-## About
+## Overview
 When experts build a "phylogeny" or "tree" showing the relationships of species, they may spend months on gathering data, doing quality-control, and carrying out statistical inference using software so compute-intensive it often requires special servers running for weeks at a time.  For non-experts, the cost of getting a custom phylogeny is usually prohibitive; for an educator, student, or lay-person, it is almost unthinkable.  
 
 This situation is about to change.  
@@ -20,3 +20,13 @@ The Phylotastic system aims at rapid and broad dissemination of knowledge ultima
 * [[PlansReposProducts]] - links to plans and other resources for products in development
 * [[WeeklyBullets]] - where to put your weekly bullet points
 * [Outreach strategy](https://github.com/phylotastic/phylotastic/blob/master/outreach/outreach_strategy.md) - how we plan to grow a community of supporters and engage with the broader world
+
+## Open development model
+The Phylotastic project has an open-source open-development model.  We have a public channel for project communication, a public issue tracker, and public github repos for all of our source-code.  The way to join the project is just to start participating by making a comment or request.   
+
+## About us
+The system owners of the Phylotastic project are funded by the National Science Foundation (NSF).  We are
+* the [IBBR team](https://www.ibbr.umd.edu/profiles/arlin-stoltzfus) of Arlin Stoltzfus (design, testing, outreach)
+* the [NMSU team](http://www.cs.nmsu.edu/wp13/enrico-pontelli/) of Enrico Pontelli (knowledge representation and reasoning)
+* the [DateLife](http://datelife.org/) team of Brian O'Meara at UTK (phylogeny calibration)
+* the [Global Names]() team of Dmitry Mozzherin at UIUC (taxonomic intelligence)
