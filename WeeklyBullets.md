@@ -12,6 +12,25 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of Feb 26 to Mar 3, 2016
+* Abu Saleh
+* Arlin
+   * mobile app redesign 
+      * workflow and requirements 
+      * live mockup 
+   * image library for OCR tests 
+      * 98 images from Longwood Gardens trip 
+      * selected images for easy, medium, hard OCR test
+   * worked with Dail on list server schema
+   * worked with Thanh on OCR accuracy analysis 
+   * still trying to get my portal installation running
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of Feb 18 to Feb 25, 2016
 * Abu Saleh
   - Prepared two documents and one sample xml file related to Species List Server.
