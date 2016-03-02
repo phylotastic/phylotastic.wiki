@@ -30,7 +30,7 @@
 * New services we need for web UI and other applications - Abu Saleh
    * ~~get species for taxon~~
       * ~~get species from taxon & country~~ 
-   * `species list server` 
+   * *species list server* 
    * ? a second name-extractor (other than GNRD)
    * 
 * Services ontology - Thanh, Enrico
@@ -51,15 +51,15 @@
    * implement automatic system
 * generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
    * ~~initial design and mockup (Arlin)~~
-   * `initial implementation (Van)`
-      * `extract names from source`
-      * `tree retrieval`
-      * `tree display`
+   * *initial implementation (Van)*
+      * *extract names from source*
+      * *tree retrieval*
+      * *tree display*
       * output features 
    * build out features 
-      * `name matching with user approve-delete`
-      * `taxon sampling` 
-      * `gallery features` 
+      * *name matching with user approve-delete*
+      * *taxon sampling* 
+      * *gallery features* 
    * improve usability (about, FAQ, feedback, videos)
 * broad suite of tests (March 1)
    * black-box tests of accuracy
