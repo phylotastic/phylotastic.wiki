@@ -27,6 +27,16 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
+    * Created resolution service converting it to docker at University of Illinois. Service is at res.globalnames.org for now.
+    * Ran benchmarks -- resolver is about 2-2.5 times faster than on MBL machine
+    * Updated name-spotter gem to 0.3.1 version to fix GNRD bug where terminal name cannot be found
+    * Refactor name-spotter
+    * Upgraded NetiNeti name finding engine to use modern python libraries, converted it to Docker container
+    * Converted TaxonFinder to Docker container
+    * Tried to update GNRD, however the code is to 'monolithic' to upgrade to modern gems, libraries
+    * In the process of rewriting GNRD from scratch to modular architecture.
+    * Received a new Dell R630 server to be CoreOS node/Kubernetes master node and to run a 2 database server containers
+    * Placed the server on the rack, did paperwork to plug it in, hopefully tomorrow it will go online.
 * Enrico
 * Thanh
 * Van
