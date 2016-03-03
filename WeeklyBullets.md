@@ -54,7 +54,7 @@ Please add a few bullet points to describe what you did this week
   * Refined tree viewer.
   * Social integration (for facebook).
   * Tree image storing in server and in client.
-  * Proposed the idea of using NoSQL, non-relational DB instead of relational DB for pre-defined list scenario.
+  * Proposed the idea of using non-relational DB instead of relational DB for pre-defined list scenario.
 
 ## Week of Feb 18 to Feb 25, 2016
 * Abu Saleh
