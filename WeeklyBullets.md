@@ -14,6 +14,10 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of Feb 26 to Mar 3, 2016
 * Abu Saleh
+  - Completed reviewing database schema of species list server. 
+  - Did some research to choose the database system (relational or document-oriented) to implement species list server.
+  - Tested features of MongoDB (a document-oriented database) locally to create database of species list server.
+  - Started writing code for inserting and querying species list server database. 
 * Arlin
    * mobile app redesign 
       * workflow and requirements 
