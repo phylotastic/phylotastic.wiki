@@ -50,6 +50,11 @@ Please add a few bullet points to describe what you did this week
    * Study new design and new features in Mobile Application
    * Start collecting web services that will be used in mobile app 
 * Van
+  * Gallery carousel view.
+  * Refined tree viewer.
+  * Social integration (for facebook).
+  * Tree image storing in server and in client.
+  * Proposed the idea of using NoSQL for pre-defined list scenario.
 
 ## Week of Feb 18 to Feb 25, 2016
 * Abu Saleh
