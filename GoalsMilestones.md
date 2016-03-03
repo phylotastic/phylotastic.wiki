@@ -88,6 +88,7 @@
    * EOL image service (get image for species)
    * species page-rank service 
    * DateLife scaling service
+   * gallery service
 * controller that implements automated planning (June 1)
 
 ### Milestones for the more distant future 
