@@ -39,6 +39,12 @@ Please add a few bullet points to describe what you did this week
     * Placed the server on the rack, did paperwork to plug it in, hopefully tomorrow it will go online.
 * Enrico
 * Thanh
+   * Search solution for prune service/tool or other tool that can reduce huge Newick tree.
+   * Tested and reported OCR Accuracy for Easy and Medium images folders (From Arlin)
+   * Continue testing Longwood Gardens images signage and multi-signs.
+   * worked with Arlin on OCR accuracy analysis  
+   * Study new design and new features in Mobile Application
+   * Start collecting web services that will be used in mobile app 
 * Van
 
 ## Week of Feb 18 to Feb 25, 2016
