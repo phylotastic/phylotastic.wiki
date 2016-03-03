@@ -35,7 +35,7 @@ Please add a few bullet points to describe what you did this week
     * Converted TaxonFinder to Docker container
     * Tried to update GNRD, however the code is to 'monolithic' to upgrade to modern gems, libraries
     * In the process of rewriting GNRD from scratch to modular architecture.
-    * Received a new Dell R630 server to be CoreOS node/Kubernetes master node and to run a 2 database server containers
+    * Received a new Dell R630 server to be CoreOS node/Kubernetes master node and to run 2 database server containers
     * Placed the server on the rack, did paperwork to plug it in, hopefully tomorrow it will go online.
 * Enrico
 * Thanh
