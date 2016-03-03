@@ -74,9 +74,10 @@
       * ~~capacity to distribute app~~
       * functional testing in museums and zoos
 
-### Milestones for 2nd quarter of 2016
+### (draft, not approved) Milestones for 2nd quarter of 2016
 * generalized web UI 
    * get reliability up to 80 % for name extraction and tree acquisition 
+   * build out features based on user feedback from Dail
    * bring consultants on board for evaluation and redesign
    * improve embedded tree view
 * mobile app
@@ -86,6 +87,7 @@
 * add more services 
    * EOL image service (get image for species)
    * species page-rank service 
+   * DateLife scaling service
 * controller that implements automated planning (June 1)
 
 ### Milestones for the more distant future 
