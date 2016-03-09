@@ -12,6 +12,19 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 4 Mar to 10 Mar, 2016
+* Abu Saleh
+* Arlin
+   * in support of OCR testing, collected 30 images from national zoo, added to repo with metadata
+   * started sketching requirements for 3 new services (image, gallery, popularity)
+   * pondered goals for next quarter
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of Feb 26 to Mar 3, 2016
 * Abu Saleh
   - Completed reviewing database schema of species list server and formatted csv files sent by Dail. 
