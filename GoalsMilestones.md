@@ -51,13 +51,13 @@
    * implement automatic system
 * generalized web UI (Feb 5) Van, Dail, Arlin, Enrico
    * ~~initial design and mockup (Arlin)~~
-   * **initial implementation (Van)**
-      * **extract names from source**
-      * **tree retrieval**
-      * **tree display**
-      * output features 
+   * ~~initial implementation (Van)~~ March 2
+      * ~~extract names from source~~
+      * ~~tree retrieval~~
+      * ~~tree display~~
+      * ~~output features~~ 
    * build out features 
-      * **name matching with user approve-delete**
+      * ~~name matching with user approve-delete~~
       * **taxon sampling** 
       * **gallery features** 
    * improve usability (about, FAQ, feedback, videos)
