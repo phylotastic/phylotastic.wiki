@@ -84,6 +84,10 @@
    * improve tree view
    * redesign with better workflow & user control 
    * share with alpha testers (Arlin has a list) 
+* design and implement minimal metadata model for trees
+   * design model to cover date, methods, sources
+   * implement model in mobile app and web tool
+   * [design model for metadata in NeXML]
 * add more services 
    * EOL image service (get image for species)
    * species page-rank service 
