@@ -35,6 +35,9 @@ Please add a few bullet points to describe what you did this week
    * Re-formatted .csv files of taxonomic surveys/lists, with minimum information that we would like the user to supply
    * Spoke (in conversation) with Karen (OpenTree) to verify if the information requested by our community can actually be extracted from OpenTree
 * Dima
+   * Complete refactoring of GNRD -- functionality is there, now working on web interface/API
+   * Development of Scala-based Resolver -- Started a milestone to deveop 'proof of concept' fast and scalable globalnames index/resolution service. This week work is on data migration using Spark (speedup from 5 days to 800 seconds for mobilizing data from MySQL), API work, backend and GUI for 'faceted' search.
+   * Preparing to Catalogue of Life meeting in the start of April
 * Enrico
 * Thanh
    * Design framework for new UI and workflow iOS App
