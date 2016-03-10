@@ -15,7 +15,7 @@ Please add a few bullet points to describe what you did this week
 ## Week of 4 Mar to 10 Mar, 2016
 * Abu Saleh
   - Completed setting up the database of species list service on phylo server.
-  - Finished coding module to insert and query the species list service database.
+  - Finished coding module to insert into and query the species list service database.
   - Imported the formatted csv files (provided by Dail) to the species list service database.
   - Designed the API (insert list, get list, get species) for species list service. Examples are the following:
     * To get lists of a user- http://phylo.cs.nmsu.edu:5005/phylotastic_ws/sls/get_list?user_id=2
