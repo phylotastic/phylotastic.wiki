@@ -29,6 +29,11 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+   * Design framework for new UI and workflow iOS App
+   * Implement design UI layout for all views iOS App
+   * Start developing code for new UI design and workflow iOS App
+   * Complete minimum-workflow iOS App
+   * Continue testing OCR
 * Van
 
 ## Week of Feb 26 to Mar 3, 2016
