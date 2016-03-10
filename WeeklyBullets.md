@@ -21,6 +21,9 @@ Please add a few bullet points to describe what you did this week
    * pondered goals for next quarter
 * Brian
 * Dail
+   * Collected images from US Herbarium and added to the repo of 'hard' images.  Currently summarising the metadata.
+   * Synthesising the suggestions from the community into use-cases.
+   * Supplied Abu with .csv files of taxonomic surveys/lists, with minimum information that we would like the user to supply
 * Dima
 * Enrico
 * Thanh
