@@ -26,6 +26,8 @@ Please add a few bullet points to describe what you did this week
    * started sketching requirements for 3 new services (image, gallery, popularity)
    * pondered goals for next quarter
 * Brian
+   * Re-acquired chronograms from OToL: now up to 100
+   * Digging more into updating DateLife code
 * Dail
    * Collected images from US Herbarium and added to the repo of 'hard' images.  Currently summarising the metadata.
    * Went through use-cases with Arlin, evaluating which services should be implented first and which are not really Phylotastic
