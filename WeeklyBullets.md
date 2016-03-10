@@ -15,6 +15,7 @@ Please add a few bullet points to describe what you did this week
 ## Week of 4 Mar to 10 Mar, 2016
 * Abu Saleh
 * Arlin
+   * created [simpler design of mobile app UI](http://lumzy.com/access/?id=A555DFB5DA1C668C681993D3E9005ED2) to serve as minimally viable product
    * in support of OCR testing, collected 30 images from national zoo, added to repo with metadata
    * started sketching requirements for 3 new services (image, gallery, popularity)
    * pondered goals for next quarter
