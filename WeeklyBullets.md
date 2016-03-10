@@ -14,6 +14,12 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 4 Mar to 10 Mar, 2016
 * Abu Saleh
+  - Completed setting up the database of species list service on phylo server.
+  - Finished coding module to insert and query the species list service database.
+  - Imported the formatted csv files (provided by Dail) to the species list service database.
+  - Designed the API for species list service. Examples are the following:
+    * To get lists of a user- http://phylo.cs.nmsu.edu:5005/phylotastic_ws/sls/get_list?user_id=2
+    * To get species of a list- http://phylo.cs.nmsu.edu:5005/phylotastic_ws/sls/get_species?user_id=2&list_id=2
 * Arlin
    * created [simpler design of mobile app UI](http://lumzy.com/access/?id=A555DFB5DA1C668C681993D3E9005ED2) to serve as minimally viable product
    * in support of OCR testing, collected 30 images from national zoo, added to repo with metadata
