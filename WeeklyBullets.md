@@ -25,6 +25,7 @@ Please add a few bullet points to describe what you did this week
    * Went through use-cases with Arlin, evaluating which services should be implented first and which are not really Phylotastic
    * Formatting the suggestions into use-cases
    * Re-formatted .csv files of taxonomic surveys/lists, with minimum information that we would like the user to supply
+   * Spoke (in conversation) with Karen (OpenTree) to verify if the information requested by our community can actually be extracted from OpenTree
 * Dima
 * Enrico
 * Thanh
