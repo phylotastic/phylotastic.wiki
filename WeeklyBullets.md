@@ -46,6 +46,10 @@ Please add a few bullet points to describe what you did this week
    * Complete minimum-workflow iOS App
    * Continue testing OCR
 * Van
+   * Delete trees, jobs
+   * Job view
+   * Explore view
+   * Config search engine
 
 ## Week of Feb 26 to Mar 3, 2016
 * Abu Saleh
