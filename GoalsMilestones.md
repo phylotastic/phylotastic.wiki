@@ -74,9 +74,16 @@
       * ~~capacity to distribute app~~
       * functional testing in museums and zoos
 
-### (draft, not approved) Milestones for 2nd quarter of 2016
+### Milestones for 2nd quarter of 2016
+
+This will be supplemented by some 1st-quarter goals that we expect will be incomplete. 
+* back-end services 
+   * in conjunction with testing (below), get reliability up to 80 % for name extraction and tree acquisition 
+   * add EOL image service (get image for species)
+   * add species page-rank service 
+   * add DateLife scaling service
+   * add phylotastic gallery service
 * generalized web UI 
-   * get reliability up to 80 % for name extraction and tree acquisition 
    * build out features based on user feedback from Dail
    * bring consultants on board for evaluation and redesign
    * improve embedded tree view
@@ -88,11 +95,6 @@
    * design model to cover date, methods, sources
    * implement model in mobile app and web tool
    * [design model for metadata in NeXML]
-* add more services 
-   * EOL image service (get image for species)
-   * species page-rank service 
-   * DateLife scaling service
-   * gallery service
 * controller that implements automated planning (June 1)
 
 ### Milestones for the more distant future 
