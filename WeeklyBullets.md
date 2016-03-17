@@ -24,6 +24,9 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Fix bugs and implement some improvements for iOS mobile app
+  * Start developing Android version
+  * Complete first version for Android
 * Van
 
 ## Week of 4 Mar to 10 Mar, 2016
