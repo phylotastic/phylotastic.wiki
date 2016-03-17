@@ -12,6 +12,20 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 11 Mar to 17 Mar, 2016
+* Abu Saleh
+* Arlin
+   * chatted with YW about joint projects.  will explain at meeting today
+   * reviewed progress on web tool
+   * reviewed progress on mobile app
+   * sketched design of image server
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 4 Mar to 10 Mar, 2016
 * Abu Saleh
   - Completed setting up the database of species list service on phylo server.
