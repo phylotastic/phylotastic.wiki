@@ -22,6 +22,9 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
+   * continue rewriting GNRD
+   * Scala-based resolver incoproration of GNI (global names index) functionality (by @alexander-myltsev)
+   * Testing CyVerse (formerly known as iPlant initiative) and their docker and cloud services
 * Enrico
 * Thanh
   * Fix bugs and implement some improvements for iOS mobile app
