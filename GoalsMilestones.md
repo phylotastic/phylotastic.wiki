@@ -2,7 +2,7 @@
 ### Deliverables 
 #### By the end of project year 1 (July, 2016) 
 * Generalized multi-functional web UI
-* Submitted manuscript on generalized web UI 
+* Submitted manuscript on project architecture and generalized web UI 
 * At least one app with complete workflow 
 * At least 2 of every kind of major service in the registry
    * 2 tree stores
@@ -11,6 +11,7 @@
    * 2 display services
 
 #### By the end of 2016 
+* at least one outreach event (e.g., meeting workshop)
 
 ### Milestones for 1st quarter of 2016
 * ~~Communication & outreach strategy  (Jan 30)~~  Arlin (Feb 24)
@@ -30,7 +31,7 @@
 * New services we need for web UI and other applications - Abu Saleh
    * ~~get species for taxon~~
       * ~~get species from taxon & country~~ 
-   * **species list server** 
+   * ~~species list server~~ 
    * ? a second name-extractor (other than GNRD)
    * 
 * Services ontology - Thanh, Enrico
@@ -56,10 +57,10 @@
       * ~~tree retrieval~~
       * ~~tree display~~
       * ~~output features~~ 
-   * build out features 
+   * ~~build out features~~ 
       * ~~name matching with user approve-delete~~
-      * **taxon sampling** 
-      * **gallery features** 
+      * ~~taxon sampling~~
+      * ~~gallery features~~ 
    * improve usability (about, FAQ, feedback, videos)
 * broad suite of tests (March 1)
    * black-box tests of accuracy
@@ -67,12 +68,12 @@
    * tests for metadata and informative error messages
    * tests of speed and capacity load testing (jmeter)
    * regular uptime tests-- build up history on each registered service
-* mobile app 
+* ~~mobile app~~ (completed 17 Mar) 
    * ~~initial implementation in Android and iOS~~
       * ~~accumulate list of species (incremental tree build)~~
-   * initial team testing 
+   * ~~initial team testing~~ 
       * ~~capacity to distribute app~~
-      * functional testing in museums and zoos
+      * ~~functional testing in museums and zoos~~
 
 ### Milestones for 2nd quarter of 2016
 
@@ -84,22 +85,35 @@ This will be supplemented by some 1st-quarter goals that we expect will be incom
    * add DateLife scaling service
    * add phylotastic gallery service
 * generalized web UI 
-   * build out features based on user feedback from Dail
+   * derive prioritized list of features based on user feedback (Dail)
+      * minimally viable product (MVP)
+      * additional features
+   * build MVP (Van, Dail)
    * bring consultants on board for evaluation and redesign
-   * improve embedded tree view
-* mobile app
-   * improve tree view
-   * redesign with better workflow & user control 
-   * share with alpha testers (Arlin has a list) 
+* mobile app 
+   * MVP redesign with better workflow & user control 
+      * ~~list-capture-repeat-list-tree workflow~~ 
+      * ~~list management (add, rename, edit)~~
+      * ~~how-to~~
+      * informative error messages
+   * share with alpha testers (Arlin) 
+   * make plan to go ahead (or not) based on feedback
+* tree viewer criteria and evaluation 
+   * develop criteria for viewer 
+   * evaluate available viewers 
 * design and implement minimal metadata model for trees
    * design model to cover date, methods, sources
    * implement model in mobile app and web tool
    * [design model for metadata in NeXML]
 * controller that implements automated planning (June 1)
+* manuscript
+   * decision on main points
+   * outline
+   * figures 
+   * draft
 
 ### Milestones for the more distant future 
 * Services registry - Abu, Enrico 
    * document how to register new services
    * handle requests to register new services
 
-* (milestone for manuscript)
