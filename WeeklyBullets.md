@@ -12,6 +12,17 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 18 Mar to 24 Mar, 2016
+* Abu Saleh
+* Arlin
+   * mobile app testing 
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 11 Mar to 17 Mar, 2016
 * Abu Saleh
 * Arlin
