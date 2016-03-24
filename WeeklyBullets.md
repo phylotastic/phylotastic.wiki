@@ -14,6 +14,16 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 18 Mar to 24 Mar, 2016
 * Abu Saleh
+  - Implemented the following features for species list services:
+    1. Inserting species to an existing list.
+    2. Remove species from an existing list.
+    3. Remove a complete list.
+    4. Concept of public and private lists. Retrieval of public lists by any user.
+  - Completed writing documentation of species list services API. (https://github.com/phylotastic/phylo_services_docs/blob/master/SpeciesListServer/SpeciesListServicesDescription.md)
+  - Updated [SpeciesListArchiveGuide](https://github.com/phylotastic/phylo_services_docs/blob/master/SpeciesListServer/SpeciesListArchiveGuide.md) according to the new schema of species list services.
+  - Finished investigating [**Felidae** behavior in taxon to species service](https://github.com/phylotastic/phylo_webservices/issues/9) and prepared a [bug report](https://github.com/phylotastic/phylo_services_docs/blob/master/BugReports/Taxon%20to%20species%20service%20bug%20report.md)
+  - Compiled a test case for error response in Open Tree API and posted it in https://github.com/OpenTreeOfLife/feedback/issues/242
+  
 * Arlin
    * mobile app testing 
 * Brian
