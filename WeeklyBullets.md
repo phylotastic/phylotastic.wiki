@@ -28,7 +28,9 @@ Please add a few bullet points to describe what you did this week
    * mobile app testing 
 * Brian
 * Dail
-* Dima
+* Dima 
+  * Integration of Spark into data import for resolver (speedup from days to ~10 minutes)
+  * Coninue work on rewriting gnrd
 * Enrico
 * Thanh
   * Implement *Medium* and *Low* requirements for iOS Application
