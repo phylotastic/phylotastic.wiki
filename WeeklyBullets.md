@@ -21,6 +21,8 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Implement *Medium* and *Low* requirements for iOS Application
+  * Continue working on Phylotastic android version
 * Van
 
 ## Week of 11 Mar to 17 Mar, 2016
