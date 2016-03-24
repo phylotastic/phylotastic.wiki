@@ -34,6 +34,9 @@ Please add a few bullet points to describe what you did this week
   * Implement *Medium* and *Low* requirements for iOS Application
   * Continue working on Phylotastic android version
 * Van
+  * CSV reader and convert list as well as species details from CSV files to workable format.
+  * Refine sign in, sign up and forgot password interfaces.
+  * Refactor code for optimization
 
 ## Week of 11 Mar to 17 Mar, 2016
 * Abu Saleh
