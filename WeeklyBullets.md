@@ -20,6 +20,11 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 25 Mar to 31 Mar, 2016
 * Abu Saleh
+  - Finished coding module for the species to images service (EOL).
+    - Added API for the service: http://phylo.cs.nmsu.edu:5004/phylotastic_ws/si/eol/get_images?species=Panthera%20leo
+  - Modified code of taxon to species service to fix the "Felidae" issue.
+    - Implemented cache to improve the taxon to species service response time.
+  - Modified code of get_tree service to use the induced_subtree method of Open Tree.
 * Arlin
    * met with PIs to discuss progress
    * worked with Dail to summarize user feedback and identify priorities
