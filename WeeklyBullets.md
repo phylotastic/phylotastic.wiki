@@ -5,6 +5,10 @@
 * Arlin
 * Brian
 * Dail
+   * tried to install web-portal a couple of times on my mac
+   * installing the web-portal on new (old) mac which i first need to update everything
+   * started cronjob which is testing one of Abu's services everyday
+   * finished pulling together the use cases which are now on github
 * Dima
 * Enrico
 * Thanh
