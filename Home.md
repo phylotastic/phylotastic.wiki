@@ -24,6 +24,8 @@ The Phylotastic system aims at rapid and broad dissemination of knowledge ultima
 ## Open development model
 The Phylotastic project has an open-source open-development model.  We have a public channel for project communication, a public issue tracker, and public github repos for all of our source-code.  The way to join the project is just to start participating by making a comment or request.   
 
+[![Throughput Graph](https://graphs.waffle.io/phylotastic/phylotastic/throughput.svg)](https://waffle.io/phylotastic/phylotastic/metrics)
+
 ## About us
 The system owners of the Phylotastic project are funded by the National Science Foundation (NSF).  We are
 * the [IBBR team](https://www.ibbr.umd.edu/profiles/arlin-stoltzfus) of Arlin Stoltzfus (design, testing, outreach)
