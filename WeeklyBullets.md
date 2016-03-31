@@ -12,6 +12,18 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 25 Mar to 31 Mar, 2016
+* Abu Saleh
+* Arlin
+   * met with PIs to discuss progress
+   * worked with Dail to summarize user feedback and identify priorities
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 18 Mar to 24 Mar, 2016
 * Abu Saleh
   - Implemented the following features for species list services:
