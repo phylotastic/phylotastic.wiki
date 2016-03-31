@@ -9,6 +9,7 @@
    * installing the web-portal on new (old) mac which i first need to update everything
    * started cronjob which is testing one of Abu's services everyday
    * finished pulling together the use cases which are now on github
+   * testing iOS App and creating suggestions together with Arlin
 * Dima
 * Enrico
 * Thanh
