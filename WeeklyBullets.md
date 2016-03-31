@@ -13,6 +13,9 @@
    * testing iOS App and creating suggestions together with Arlin
    * for the old mac: created a phylotastic e-mail and apple ID: phylotastic.tol@gmail.com. Can give more information on passcodes and all if wanted
 * Dima
+   * Finished all features/tests in rewritten GNRD
+   * about 50% of API is working for new, much faster resolver
+   * ~100 times speed improvement in migrating data from old resolver to new (5days to 20 minutes, thanks to Spark
 * Enrico
 * Thanh
 * Van
