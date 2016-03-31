@@ -10,6 +10,7 @@
    * started cronjob which is testing one of Abu's services everyday
    * finished pulling together the use cases with Arlin's input, which are now on github
    * testing iOS App and creating suggestions together with Arlin
+   * for the old mac: created a phylotastic e-mail and apple ID: phylotastic.tol@gmail.com. Can give more information on passcodes and all if wanted
 * Dima
 * Enrico
 * Thanh
