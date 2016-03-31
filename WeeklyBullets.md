@@ -39,6 +39,8 @@ Please add a few bullet points to describe what you did this week
    * Find solution for *Email to me* feature
    * Working on bug *tree view cut off a bottom* but that is not successful
 * Van
+   * Build trees from public lists, unsubcribe to public lists
+   * Edit species in a list
 
 ## Week of 18 Mar to 24 Mar, 2016
 * Abu Saleh
