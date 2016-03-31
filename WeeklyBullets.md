@@ -31,6 +31,8 @@ Please add a few bullet points to describe what you did this week
    * Continue fix *Low priority bugs for iOS Mobile App
    * Look for Authentication solution (apply for alpha testers)
    * Find solution for Swipe-to-delete graphic visulization in mobile app
+   * Find solution for *Email to me feature
+   * Working on bug "tree view cut off a bottom" but that is not successful
 * Van
 
 ## Week of 18 Mar to 24 Mar, 2016
