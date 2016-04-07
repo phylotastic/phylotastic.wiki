@@ -49,10 +49,11 @@ Please add a few bullet points to describe what you did this week
    * ~100 times speed improvement in migrating data from old resolver to new (5days to 20 minutes, thanks to Spark
 * Enrico
 * Thanh
-   * Implement Authentication feature for Mobile App
-   * Implement Authentication service on Google Cloud Platform
-   * Fix some bugs mobile app
-   * Create and send information for Van and Abu
+   * Implemented Authentication feature for Mobile App
+   * Implemented Authentication service on Google Cloud Platform
+   * Fixed some bugs mobile app
+   * Created and sent information for Van and Abu
+   * Discussed with Dail about OpenTree issue and tree visualization
 * Van
 
 ## Week of 25 Mar to 31 Mar, 2016
