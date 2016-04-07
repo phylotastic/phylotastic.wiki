@@ -27,7 +27,7 @@ Please add a few bullet points to describe what you did this week
 * Brian
   * Refactored DateLife. 
     * It can now work as a standalone package, with a cache of OpenTree trees (which can be updated).
-    * Added unit testing to core code: 9 tests, with 17 check conditions. See status at https://github.com/phylotastic/datelife/blob/master/README.md.
+    * Added unit testing to core code: 9 tests, with 17 check conditions. See status at https://github.com/phylotastic/datelife/blob/master/README.md (or right here: [![Build Status](https://travis-ci.org/phylotastic/datelife.svg)](https://travis-ci.org/phylotastic/datelife))
     * Initial server is having issues. Planning to put on new server. Perhaps switch to OpenCPU rather than FastRWeb
 * Dail
 * Dima
