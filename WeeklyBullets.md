@@ -55,6 +55,9 @@ Please add a few bullet points to describe what you did this week
    * Created and sent information for Van and Abu
    * Discussed with Dail about OpenTree issue and tree visualization
 * Van
+   * Integrate google authentication
+   * Display images in tree and increase user experiment when interact with tree
+   * Redesign phylo-jobs view
 
 ## Week of 25 Mar to 31 Mar, 2016
 * Abu Saleh
