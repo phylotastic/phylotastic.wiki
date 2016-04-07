@@ -21,6 +21,19 @@
 * Van
 
 Please add a few bullet points to describe what you did this week
+## Week of 1 Apr to 7 Apr, 2016
+* Abu Saleh
+* Arlin
+* Brian
+  * Refactored DateLife. 
+    * It can now work as a standalone package, with a cache of OpenTree trees (which can be updated).
+    * Added unit testing to core code: 9 tests, with 17 check conditions. See status at https://github.com/phylotastic/datelife/blob/master/README.md.
+    * Initial server is having issues. Planning to put on new server. Perhaps switch to OpenCPU rather than FastRWeb
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
 
 ## Week of 25 Mar to 31 Mar, 2016
 * Abu Saleh
