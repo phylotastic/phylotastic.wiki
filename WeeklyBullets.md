@@ -56,7 +56,7 @@ Please add a few bullet points to describe what you did this week
    * Discussed with Dail about OpenTree issue and tree visualization
 * Van
    * Integrate google authentication
-   * Display images in tree and increase user experiment when interact with tree
+   * Display images in tree and refactor tree render to increase user experiment when interacting with tree
    * Redesign phylo-jobs view
 
 ## Week of 25 Mar to 31 Mar, 2016
