@@ -36,6 +36,9 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+   * Implement Authentication feature for Mobile App
+   * Implement Authentication service on Google Cloud Platform
+   * Fix some bugs mobile app
 * Van
 
 ## Week of 25 Mar to 31 Mar, 2016
