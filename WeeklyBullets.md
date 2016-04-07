@@ -5,22 +5,25 @@
 * Arlin
 * Brian
 * Dail
-   * tried to install web-portal a couple of times on my mac
-   * installing the web-portal on new (old) mac which i first need to update everything
-   * started cronjob which is testing one of Abu's services everyday
-   * finished pulling together the use cases with Arlin's input, which are now on github
-   * summarised the use-cases into features
-   * testing iOS App and creating suggestions together with Arlin
-   * for the old mac: created a phylotastic e-mail and apple ID: phylotastic.tol@gmail.com. Can give more information on passcodes and all if wanted
 * Dima
-   * Finished all features/tests in rewritten GNRD
-   * about 50% of API is working for new, much faster resolver
-   * ~100 times speed improvement in migrating data from old resolver to new (5days to 20 minutes, thanks to Spark
 * Enrico
 * Thanh
 * Van
 
 Please add a few bullet points to describe what you did this week
+## Week of 1 Apr to 7 Apr, 2016
+* Abu Saleh
+* Arlin
+   * sketched NSF report
+   * worked on issues with Thanh, Van and Abu Saleh
+   * 
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 1 Apr to 7 Apr, 2016
 * Abu Saleh
   - Written authentication module to test the validity of access_tokens.
@@ -33,7 +36,17 @@ Please add a few bullet points to describe what you did this week
     * Added unit testing to core code: 9 tests, with 17 check conditions. See status at https://github.com/phylotastic/datelife/blob/master/README.md (or right here: [![Build Status](https://travis-ci.org/phylotastic/datelife.svg)](https://travis-ci.org/phylotastic/datelife))
     * The few year old DateLife is having issues. Planning to put on new server. Perhaps switch to OpenCPU rather than FastRWeb
 * Dail
+   * tried to install web-portal a couple of times on my mac
+   * installing the web-portal on new (old) mac which i first need to update everything
+   * started cronjob which is testing one of Abu's services everyday
+   * finished pulling together the use cases with Arlin's input, which are now on github
+   * summarised the use-cases into features
+   * testing iOS App and creating suggestions together with Arlin
+   * for the old mac: created a phylotastic e-mail and apple ID: phylotastic.tol@gmail.com. Can give more information on passcodes and all if wanted
 * Dima
+   * Finished all features/tests in rewritten GNRD
+   * about 50% of API is working for new, much faster resolver
+   * ~100 times speed improvement in migrating data from old resolver to new (5days to 20 minutes, thanks to Spark
 * Enrico
 * Thanh
    * Implement Authentication feature for Mobile App
