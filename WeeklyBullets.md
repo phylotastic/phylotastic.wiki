@@ -13,23 +13,12 @@
 Please add a few bullet points to describe what you did this week
 ## Week of 1 Apr to 7 Apr, 2016
 * Abu Saleh
-* Arlin
-   * sketched NSF report
-   * worked on issues with Thanh, Van and Abu Saleh
-   * 
-* Brian
-* Dail
-* Dima
-* Enrico
-* Thanh
-* Van
-
-## Week of 1 Apr to 7 Apr, 2016
-* Abu Saleh
   - Written authentication module to test the validity of access_tokens.
   - Modified find names service to access the new GNRD API.
   - Modified species list services to resolve the conflicts in different databases and to accept "NA" values for "list_date_published" and "list_curation_date".
 * Arlin
+   * sketched NSF report
+   * worked on issues with Thanh, Van and Abu Saleh
 * Brian
   * Refactored DateLife. 
     * It can now work as a standalone package, with a cache of OpenTree trees (which can be updated).
