@@ -11,6 +11,24 @@
 * Van
 
 Please add a few bullet points to describe what you did this week
+## Week of 8 Apr to 14 Apr,2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+  * Implement Android version Tree-To-Go Phylotastic Mobile App
+  * Build Automatic Testing framework (Travis) 
+    * https://travis-ci.org/phylotastic/phylo_webservices
+    * Web Serices are tested based on document : https://github.com/phylotastic/phylo_services_docs/blob/master/ServiceDescription/PhyloServicesDescription.md
+  * Implement Test functions and 3 Test Cases for Web service 1 : Find Scientific Names on web pages
+  * Implement Test functions and 2 Test Cases for Web service 2 : Find Scientific Names on free-form text
+  * Implement Test functions and 4 Test Cases for Web service 3 (both GET and POST method): Resolve Scientific Names with Open Tree TNRS
+  * Implement Test functions and 4 Test Cases for Web service 4 (both GET and POST method): Resolve Scientific Names with GNR TNRS
+  * Implement Test functions and 2 Test Cases for Web service 5 : Get Phylogenetic Trees from Open Tree of Life 
+* Van
 ## Week of 1 Apr to 7 Apr, 2016
 * Abu Saleh
   - Written authentication module to test the validity of access_tokens.
