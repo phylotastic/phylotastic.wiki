@@ -13,6 +13,10 @@
 Please add a few bullet points to describe what you did this week
 ## Week of 8 Apr to 14 Apr,2016
 * Abu Saleh
+  - Implemented the web service to get species (of a taxon) having genome sequence in NCBI.
+    * Created the API for the service: http://phylo.cs.nmsu.edu:5004/phylotastic_ws/ts/ncbi/genome_species?taxon=Panthera
+  - Included the API description of image service and genome service in https://github.com/phylotastic/phylo_services_docs/blob/master/ServiceDescription/PhyloServicesDescription.md
+  - Modified the find names service to reflect the new change in response urls and status codes of GNRD. 
 * Arlin
 * Brian
 * Dail
