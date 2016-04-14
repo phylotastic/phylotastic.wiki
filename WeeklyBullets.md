@@ -18,6 +18,7 @@ Please add a few bullet points to describe what you did this week
   - Included the API description of image service and genome service in https://github.com/phylotastic/phylo_services_docs/blob/master/ServiceDescription/PhyloServicesDescription.md
   - Modified the find names service to reflect the new change in response urls and status codes of GNRD. 
 * Arlin
+   * finished up tester instructions, sent tester info to Thanh
 * Brian
 * Dail
 * Dima
