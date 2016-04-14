@@ -6,10 +6,6 @@
 * Brian
 * Dail
 * Dima
-  * Running new gnrd at http://finder.globalnames.org
-  * work with Phylotastic, Biodiversity Heritage Library on ironing out bugs
-  * Setting up CoreOS cluster for Kubernetes to set next generation resolver and finder
-  * Finishing up paper about gnparser
 * Enrico
 * Thanh
 * Van
@@ -26,6 +22,10 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
+  * Running new gnrd at http://finder.globalnames.org
+  * work with Phylotastic, Biodiversity Heritage Library on ironing out bugs
+  * Setting up CoreOS cluster for Kubernetes to set next generation resolver and finder
+  * Finishing up paper about gnparser
 * Enrico
 * Thanh
   * Implement Android version Tree-To-Go Phylotastic Mobile App
