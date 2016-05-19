@@ -11,6 +11,17 @@
 * Van
 
 Please add a few bullet points to describe what you did this week
+
+## Week of 20 May to 26 May, 2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 8 Apr to 14 Apr,2016
 * Abu Saleh
   - Implemented the web service to get species (of a taxon) having genome sequence in NCBI.
