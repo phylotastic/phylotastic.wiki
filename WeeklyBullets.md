@@ -16,6 +16,7 @@ Please add a few bullet points to describe what you did this week
 * Abu Saleh
 * Arlin
 * Brian
+  - Substantial updates to DateLife. [R package that runs the main functions](https://github.com/phylotastic/datelife) is now separate (and useful on its own) from the [web interface code](https://github.com/phylotastic/datelifeweb) (which now includes an API). Changes haven't moved over to the datelife.org server yet, but see https://github.com/phylotastic/datelifeweb for how to install and play with GUI and https://phylotastic.ocpu.io/datelifeweb for the continuous integration test version. Still premature to do real testing on this (unit testing being built in to the core code, not for the web yet).
 * Dail
 * Dima
 * Enrico
