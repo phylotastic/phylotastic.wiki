@@ -18,6 +18,11 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
+  - Fixes in GNRD a few problems found by Biodiversity Heritage Library
+  - In the process of a complete rewrite of NetiNeti with a goal to have it the only engine needed for name   
+    finding, dramatic increase of NetiNeti quality, recreation of White, Grey, Black dictionaries. I am also 
+    trying to add authorship to found names on top of canonical forms.
+  - Paper is out about gn-crossmapper, GenBank, Dryad: http://bdj.pensoft.net/articles.php?id=8080 
 * Enrico
 * Thanh
 * Van
