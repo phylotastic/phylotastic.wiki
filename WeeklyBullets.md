@@ -18,15 +18,9 @@ Please add a few bullet points to describe what you did this week
 * Brian
 * Dail
 * Dima
-  - Fixes in GNRD a few problems found by Biodiversity Heritage Library
-  - In the process of a complete rewrite of NetiNeti with a goal to have it the only engine needed for name   
-    finding, dramatic increase of NetiNeti quality, recreation of White, Grey, Black dictionaries. I am also 
-    trying to add authorship to found names on top of canonical forms.
-  - Paper is out about gn-crossmapper, GenBank, Dryad: http://bdj.pensoft.net/articles.php?id=8080 
 * Enrico
 * Thanh
 * Van
-  - Export taxon matching report to pdf
 
 ## Week of 20 May to 26 May, 2016
 * Abu Saleh
@@ -34,16 +28,23 @@ Please add a few bullet points to describe what you did this week
   - Identified the reason for the difference in output between the NCBI search interface and taxon_to_genome_species service.
   - Modified resolver service to handle large queries. (related to [issue#99] (https://waffle.io/phylotastic/phylotastic/cards/573e3c468f927bef0010496a))
 * Arlin
+   * worked with Dail on tree comparison
 * Brian
   - Substantial updates to DateLife. [R package that runs the main functions](https://github.com/phylotastic/datelife) is now separate (and useful on its own) from the [web interface code](https://github.com/phylotastic/datelifeweb) (which now includes an API). Changes haven't moved over to the datelife.org server yet, but see https://github.com/phylotastic/datelifeweb for how to install and play with GUI and https://phylotastic.ocpu.io/datelifeweb for the continuous integration test version. Still premature to do real testing on this (unit testing being built in to the core code, not for the web yet).
 * Dail
 * Dima
+  - Fixes in GNRD a few problems found by Biodiversity Heritage Library
+  - In the process of a complete rewrite of NetiNeti with a goal to have it the only engine needed for name   
+    finding, dramatic increase of NetiNeti quality, recreation of White, Grey, Black dictionaries. I am also 
+    trying to add authorship to found names on top of canonical forms.
+  - Paper is out about gn-crossmapper, GenBank, Dryad: http://bdj.pensoft.net/articles.php?id=8080 
 * Enrico
 * Thanh
   * Submit application to App store
   * Check feedback issues
   * Start writing cron job for testing
 * Van
+  - Export taxon matching report to pdf
 
 ## Week of 8 Apr to 14 Apr,2016
 * Abu Saleh
