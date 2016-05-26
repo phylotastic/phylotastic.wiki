@@ -21,6 +21,7 @@ Please add a few bullet points to describe what you did this week
 * Enrico
 * Thanh
 * Van
+  - Export taxon matching report to pdf
 
 ## Week of 20 May to 26 May, 2016
 * Abu Saleh
