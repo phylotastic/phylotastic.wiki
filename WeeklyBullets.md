@@ -40,6 +40,9 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Submit application to App store
+  * Check feedback issues
+  * Start writing cron job for testing
 * Van
 
 ## Week of 8 Apr to 14 Apr,2016
