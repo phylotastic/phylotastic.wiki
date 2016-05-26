@@ -12,6 +12,16 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 27 May to 2 June, 2016
+* Abu Saleh
+* Arlin
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 20 May to 26 May, 2016
 * Abu Saleh
 * Arlin
