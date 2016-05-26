@@ -27,7 +27,7 @@ Please add a few bullet points to describe what you did this week
 * Abu Saleh
   - Debugged the input case "Ascomycota" (reported by Dail) in taxon_to_genome_species service.
   - Identified the reason for the difference in output between the NCBI search interface and taxon_to_genome_species service.
-  - Modified resolver service to handle large queries. (related to [issue] (https://waffle.io/phylotastic/phylotastic/cards/573e3c468f927bef0010496a))
+  - Modified resolver service to handle large queries. (related to [issue#99] (https://waffle.io/phylotastic/phylotastic/cards/573e3c468f927bef0010496a))
 * Arlin
 * Brian
   - Substantial updates to DateLife. [R package that runs the main functions](https://github.com/phylotastic/datelife) is now separate (and useful on its own) from the [web interface code](https://github.com/phylotastic/datelifeweb) (which now includes an API). Changes haven't moved over to the datelife.org server yet, but see https://github.com/phylotastic/datelifeweb for how to install and play with GUI and https://phylotastic.ocpu.io/datelifeweb for the continuous integration test version. Still premature to do real testing on this (unit testing being built in to the core code, not for the web yet).
