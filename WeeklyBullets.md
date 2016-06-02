@@ -22,6 +22,8 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Working on Ontology
+  * Plan to use EOL services in Mobile App
 * Van
 
 ## Week of 20 May to 26 May, 2016
