@@ -26,6 +26,8 @@ Please add a few bullet points to describe what you did this week
   * Working on Ontology
   * Plan to use EOL services in Mobile App
 * Van
+  * Working on displaying species that are in source document but not in the tree
+  * Installed and launched converting to pdf feature to server
 
 ## Week of 20 May to 26 May, 2016
 * Abu Saleh
