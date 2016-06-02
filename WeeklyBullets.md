@@ -3,6 +3,7 @@
 ## Template (copy, don't delete) Week of Feb 18 to Feb 25, 2016
 * Abu Saleh
 * Arlin
+   * working on portal redesign.  started mocking up new version. 
 * Brian
 * Dail
 * Dima
