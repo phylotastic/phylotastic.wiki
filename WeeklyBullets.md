@@ -20,7 +20,7 @@ Please add a few bullet points to describe what you did this week
 * Arlin
 * Brian
 * Dail
-* Dima
+* Dima rewriting NetiNeti, finishing GN parser paper, transferring GN grant (still! frustrating)
 * Enrico
 * Thanh
   * Working on Ontology
