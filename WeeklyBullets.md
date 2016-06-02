@@ -20,7 +20,7 @@ Please add a few bullet points to describe what you did this week
 * Arlin
 * Brian
 * Dail
-* Dima rewriting NetiNeti, finishing GN parser paper, transferring GN grant (still! frustrating)
+* Dima rewriting NetiNeti, finishing GN parser paper, transferring GN grant (still! frustrating), import of OpenTree to new resolver
 * Enrico
 * Thanh
   * Working on Ontology
