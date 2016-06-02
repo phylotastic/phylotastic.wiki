@@ -14,6 +14,7 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 27 May to 2 June, 2016
 * Abu Saleh
+  - Added logging mechanism to every web service to track the usage rate of web services.
 * Arlin
 * Brian
 * Dail
