@@ -14,6 +14,8 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 17 to 23 June, 2016
 * Abu Saleh
+  - Created web service to compare two phylogenetic trees.
+  - Updated service description document with the new service.
 * Arlin
    * viewer requirements
    * viewer evaluation  
