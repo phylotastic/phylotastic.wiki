@@ -25,6 +25,7 @@ Please add a few bullet points to describe what you did this week
 * Enrico
 * Thanh
 * Van
+   * Implementation the new interface design
 
 ## Week of 27 May to 2 June, 2016
 * Abu Saleh
