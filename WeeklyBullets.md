@@ -12,6 +12,17 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 24 to 30 June, 2016
+* Abu Saleh
+* Arlin
+* Brian
+  - Created dockerfile to install datelife, opencpu on a docker container
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 17 to 23 June, 2016
 * Abu Saleh
   - Created web service to compare two phylogenetic trees.
@@ -20,6 +31,7 @@ Please add a few bullet points to describe what you did this week
    * viewer requirements
    * viewer evaluation  
 * Brian
+  - NSF annual report
 * Dail
 * Dima
 * Enrico
