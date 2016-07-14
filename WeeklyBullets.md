@@ -24,6 +24,8 @@ Please add a few bullet points to describe what you did this week
 * Dima
 * Enrico
 * Thanh
+  * Continue working with Ontology for WS composition 
+  * Colaborate with Abu for ETE Tree View 
 * Van
 
 ## Week of 24 to 30 June, 2016
