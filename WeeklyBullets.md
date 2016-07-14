@@ -22,7 +22,7 @@ Please add a few bullet points to describe what you did this week
    * on vacation
 * Dail
 * Dima
-   * Catalogue of Life meeting in Leiden, taxonomic crossmapping tool discussion among other things.
+   * Catalogue of Life meeting in Leiden, taxonomic crossmapping tool discussion among other things. Integration of Catalogue of Life with GN tools
 * Enrico
 * Thanh
   * Continue working with Ontology for WS composition 
