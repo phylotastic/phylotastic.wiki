@@ -22,6 +22,7 @@ Please add a few bullet points to describe what you did this week
    * on vacation
 * Dail
 * Dima
+   * Catalogue of Life meeting in Leiden, taxonomic crossmapping tool discussion among other things.
 * Enrico
 * Thanh
   * Continue working with Ontology for WS composition 
