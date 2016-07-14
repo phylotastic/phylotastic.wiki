@@ -12,6 +12,19 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 8 to 14 July, 2016
+* Abu Saleh
+* Arlin
+   * set up treeviz meeting with DH and JA
+   * cleared some old tickets
+   * reviewing project plans and progress for annual report
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 24 to 30 June, 2016
 * Abu Saleh
 * Arlin
