@@ -14,6 +14,7 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 8 to 14 July, 2016
 * Abu Saleh
+  - Continue working on ETE toolkit.
 * Arlin
    * set up treeviz meeting with DH and JA
    * cleared some old tickets
