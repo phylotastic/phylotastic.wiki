@@ -19,6 +19,7 @@ Please add a few bullet points to describe what you did this week
    * cleared some old tickets
    * reviewing project plans and progress for annual report
 * Brian
+   * on vacation
 * Dail
 * Dima
 * Enrico
