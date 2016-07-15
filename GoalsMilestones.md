@@ -112,6 +112,26 @@ This will be supplemented by some 1st-quarter goals that we expect will be incom
    * figures 
    * draft
 
+### Milestones for Q3 2016
+* admin
+   * report on first year 
+   * revised plan for second year 
+   * plan for f2f meeting
+* portal
+   * implement viewer redesign
+   * implement other UI redesign
+* major release
+   * portal 
+   * manuscript
+   * services & registry
+   * documentation 
+* outreach
+   * begin outreach at meetings 
+   * make a dedicated effort to get educators involved
+* metadata
+   * initial version of metadata model
+
+
 ### Milestones for the more distant future 
 * Services registry - Abu, Enrico 
    * document how to register new services
