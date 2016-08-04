@@ -14,6 +14,9 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 28 July to 4 August, 2016
 * Abu Saleh
+  - Joined meeting on ETE visualization tool on Tuesday.
+  - Studied the new webplugin code of ETE, tried to run the demo, faced problem, traced the error and reported to Jaime.
+  - Modified find_names_service code to accept parameters for TaxonFinder or NetiNeti engine.  
 * Arlin
    * plan for f2f meeting, travel reservations, agenda
    * reviewed some datelife code
