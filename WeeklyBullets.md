@@ -15,8 +15,12 @@ Please add a few bullet points to describe what you did this week
 ## Week of 28 July to 4 August, 2016
 * Abu Saleh
 * Arlin
+   * plan for f2f meeting, travel reservations, agenda
+   * reviewed some datelife code
+   * meetings on visualization Tuesday (ETE, phylostylotastic, etc)
+   * sketched out presentation for meetings
 * Brian
-  * Dealing with bug in archived OToL trees. Having trouble fixing due to errors importing trees. Investigating.
+   * Dealing with bug in archived OToL trees. Having trouble fixing due to errors importing trees. Investigating.
 * Dail
 * Dima
 * Enrico
