@@ -12,6 +12,17 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 28 July to 4 August, 2016
+* Abu Saleh
+* Arlin
+* Brian
+  * Dealing with bug in archived OToL trees. Having trouble fixing due to errors importing trees. Investigating.
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 8 to 14 July, 2016
 * Abu Saleh
   - Continue working on ETE toolkit.
