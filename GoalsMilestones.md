@@ -1,6 +1,5 @@
-## 2016 Goals and Milestones 
-### Deliverables 
-#### By the end of project year 1 (July, 2016) 
+# 2016 Goals
+## By the end of project year 1 (July, 2016) 
 * Generalized multi-functional web UI
 * Submitted manuscript on project architecture and generalized web UI 
 * At least one app with complete workflow 
@@ -10,10 +9,78 @@
    * probably only one dating 
    * 2 display services
 
-#### By the end of 2016 
+## By the end of 2016 
 * at least one outreach event (e.g., meeting workshop)
+* capacity to retrieve and handle multiple trees from source
+* Services registry - Abu, Enrico 
+   * document how to register new services
+   * handle requests to register new services
 
-### Milestones for 1st quarter of 2016
+# Quarterly Milestones 
+
+## Milestones for Q3 2016
+* admin
+   * report on first year 
+   * revised plan for second year 
+   * plan and execute f2f meeting
+* portal
+   * implement viewer redesign
+   * implement other UI redesign
+   * ready for alpha release by early September
+* services
+   * must have at least 2 tree sources (not just OT)
+* planning and composition 
+   * minimal demonstration 
+* major release - Oct?  
+   * portal 
+   * manuscript
+   * services & registry
+   * documentation with worked examples
+* outreach
+   * develop short slide presentation 
+   * begin outreach at meetings 
+   * make a dedicated effort to get educators involved
+* metadata
+   * initial version of metadata model
+
+## Milestones for 2nd quarter of 2016
+
+This will be supplemented by some 1st-quarter goals that we expect will be incomplete. 
+* back-end services 
+   * in conjunction with testing (below), get reliability up to 80 % for name extraction and tree acquisition 
+   * add EOL image service (get image for species)
+   * add species page-rank service 
+   * add DateLife scaling service
+   * add phylotastic gallery service
+* generalized web UI 
+   * derive prioritized list of features based on user feedback (Dail)
+      * minimally viable product (MVP)
+      * additional features
+   * build MVP (Van, Dail)
+   * bring consultants on board for evaluation and redesign
+* mobile app 
+   * MVP redesign with better workflow & user control 
+      * ~~list-capture-repeat-list-tree workflow~~ 
+      * ~~list management (add, rename, edit)~~
+      * ~~how-to~~
+      * informative error messages
+   * share with alpha testers (Arlin) 
+   * make plan to go ahead (or not) based on feedback
+* tree viewer criteria and evaluation 
+   * develop criteria for viewer 
+   * evaluate available viewers 
+* design and implement minimal metadata model for trees
+   * design model to cover date, methods, sources
+   * implement model in mobile app and web tool
+   * [design model for metadata in NeXML]
+* controller that implements automated planning (June 1)
+* manuscript
+   * decision on main points
+   * outline
+   * figures 
+   * draft
+
+## Milestones for 1st quarter of 2016
 * ~~Communication & outreach strategy  (Jan 30)~~  Arlin (Feb 24)
    * ~~plan to cultivate community of testers & commenters~~
    * ~~plan to educate, stimulate use of API~~
@@ -74,66 +141,4 @@
    * ~~initial team testing~~ 
       * ~~capacity to distribute app~~
       * ~~functional testing in museums and zoos~~
-
-### Milestones for 2nd quarter of 2016
-
-This will be supplemented by some 1st-quarter goals that we expect will be incomplete. 
-* back-end services 
-   * in conjunction with testing (below), get reliability up to 80 % for name extraction and tree acquisition 
-   * add EOL image service (get image for species)
-   * add species page-rank service 
-   * add DateLife scaling service
-   * add phylotastic gallery service
-* generalized web UI 
-   * derive prioritized list of features based on user feedback (Dail)
-      * minimally viable product (MVP)
-      * additional features
-   * build MVP (Van, Dail)
-   * bring consultants on board for evaluation and redesign
-* mobile app 
-   * MVP redesign with better workflow & user control 
-      * ~~list-capture-repeat-list-tree workflow~~ 
-      * ~~list management (add, rename, edit)~~
-      * ~~how-to~~
-      * informative error messages
-   * share with alpha testers (Arlin) 
-   * make plan to go ahead (or not) based on feedback
-* tree viewer criteria and evaluation 
-   * develop criteria for viewer 
-   * evaluate available viewers 
-* design and implement minimal metadata model for trees
-   * design model to cover date, methods, sources
-   * implement model in mobile app and web tool
-   * [design model for metadata in NeXML]
-* controller that implements automated planning (June 1)
-* manuscript
-   * decision on main points
-   * outline
-   * figures 
-   * draft
-
-### Milestones for Q3 2016
-* admin
-   * report on first year 
-   * revised plan for second year 
-   * plan for f2f meeting
-* portal
-   * implement viewer redesign
-   * implement other UI redesign
-* major release
-   * portal 
-   * manuscript
-   * services & registry
-   * documentation 
-* outreach
-   * begin outreach at meetings 
-   * make a dedicated effort to get educators involved
-* metadata
-   * initial version of metadata model
-
-
-### Milestones for the more distant future 
-* Services registry - Abu, Enrico 
-   * document how to register new services
-   * handle requests to register new services
 
