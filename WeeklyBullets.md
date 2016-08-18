@@ -14,6 +14,12 @@ Please add a few bullet points to describe what you did this week
 
 ## Week of 12 to 18 August, 2016
 * Abu Saleh
+  - Implemented several features of tree viewer using new etewebplugin.
+    - Display/Hide images on tips
+    - Align tips
+    - Change Line Thickness & Line Color
+    - Highlighting individual clades through color and boxes.
+    - Showing internal node labels
 * Arlin
    * (vacation)
    * project strategy
