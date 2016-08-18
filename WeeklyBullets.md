@@ -19,6 +19,9 @@ Please add a few bullet points to describe what you did this week
    * project strategy
    * another viz meeting
 * Brian
+   * Found two issues with rotl and datelife
+      * For more than four trees, was getting "..." rather than tree ids. Submitted issue, fixed by Joseph Brown almost immediately.
+      * Had lower tolerance for unequal brlen on storing than using trees. Changed so that they align.
 * Dail
 * Dima
 * Enrico
