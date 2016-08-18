@@ -12,6 +12,18 @@
 
 Please add a few bullet points to describe what you did this week
 
+## Week of 12 to 18 August, 2016
+* Abu Saleh
+* Arlin
+   * (vacation)
+   * project strategy
+* Brian
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 ## Week of 28 July to 4 August, 2016
 * Abu Saleh
   - Joined meeting on ETE visualization tool on Tuesday.
