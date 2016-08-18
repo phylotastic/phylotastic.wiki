@@ -17,6 +17,7 @@ Please add a few bullet points to describe what you did this week
 * Arlin
    * (vacation)
    * project strategy
+   * another viz meeting
 * Brian
 * Dail
 * Dima
