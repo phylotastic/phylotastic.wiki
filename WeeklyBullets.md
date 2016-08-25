@@ -11,6 +11,18 @@
 * Van
 
 Please add a few bullet points to describe what you did this week
+## Week of Aug 19 to Aug 25, 2016
+* Abu Saleh
+* Arlin
+* Brian
+     * complained about common names
+     * added caching to datelife docker (somewhat for performance, but mostly to try doing redirect with nginx rather than apache)
+* Dail
+* Dima
+* Enrico
+* Thanh
+* Van
+
 
 ## Week of 12 to 18 August, 2016
 * Abu Saleh
