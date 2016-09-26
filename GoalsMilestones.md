@@ -1,22 +1,89 @@
-# 2016 Goals
-## By the end of project year 1 (July, 2016) 
-* Generalized multi-functional web UI
-* Submitted manuscript on project architecture and generalized web UI 
-* At least one app with complete workflow 
-* At least 2 of every kind of major service in the registry
-   * 2 tree stores
-   * 2 TNRS
-   * probably only one dating 
-   * 2 display services
+# Publication targets 
 
-## By the end of 2016 
-* at least one outreach event (e.g., meeting workshop)
-* capacity to retrieve and handle multiple trees from source
-* Services registry - Abu, Enrico 
-   * document how to register new services
-   * handle requests to register new services
+## Through Q1, 2017
+ 
+* All - description of phylotastic system
+   * Syst Biol application note
+   * Soft release to OT and others: 15 Oct
+   * Initial plan: 15 Oct
+   * Manuscript: 15 Dec
+* Brian (DateLife) - DateLife overview paper 
+   * To do: more robust testing 
+   * Bioinfo journal
+   * Could include character-based (BOLD) scaling service
+   * Integrate scaling into portal and wrap as services
+   * Initial plan: 15 Nov
+   * Manuscript: 15 Jan
+* Arlin, Dail, Abu, collaborators - interoperable tree annotations 
+   * Evol Bioinformatics, 
+   * Initial plan: 1 Dec
+   * Manuscript: 15 Mar
+* Dail, Arlin, Enrico - phylotastic in the classroom 
+   * Audience is educators teaching university intro bio or evolution or taxon-specific courses (insects, plants)
+   * Need to identify venue
+   * Include assessment (probably have to fill out IRB)
+   * Could ask NSF for supplement for this
+   * Connect with NMSU Ed Research Office
+   * Now: Explore assessment needs and make plan to get approvals
+   * Initial plan: 15 Dec
+   * Manuscript: after formal assessment, if needed
+
+## Longer-term publication targets
+* Dail, Dima, Brian - holes in the ToL
+   * Update to Drew, et al. (2013) Lost branches on the Tree of Life. 
+   * Compare to taxonomy and species with data in NCBI, find fraction of nodes supported phylogenetically for different phyla
+   * Could also be in scope: how to assess “support” for a branch, conflict [bipartitions, quartets, etc]
+   * To do: initial assessment of feasibility
+* Enrico, Thanh, Van - description of services and semantic framework for composition
+   * Venue: applied computing journal; conference proceedings
+   * Use portal for demonstration
+* NMSU team - metadata generation of description for services used using natural language generation
+   * Venue: applied computing, AI conferences
+* Dima - name services (either standalone or part of phylotastic paper)
+   * ZooKeys - venue for taxonomic publishing to semantic web
+   * Problems & opportunities  in name-finding & resolution & integration
+* Dima et al : common names
+   * Bioinformatics journal describing the approach used
+   * Common names from images (Watson API)
+
+
 
 # Quarterly Milestones 
+
+## Milestones for Q1 2017
+
+* Image service : support for user preferences (image popularity)
+* Interoperable tree annotations
+   * Create pilot version
+   * Export the right format from the portal
+   * Ensure there are at least three other tools (ETE, Evolview, Mesquite) that will ingest this format
+   * Make validator 
+   * Conversion to New Hampshire extended or other formats
+* Metadata paper
+   * Implement workflow description via metadata from services
+* Web services composition
+   * Prototypes for full web services 
+   * Registry web services descriptions
+   * Service reliability and usage metrics [soft constraint in planning for composition]
+* Supporting assessment of coverage
+   * Identify and display nodes supported by phylogeny vs. taxonomy
+
+## Milestones for Q4 2016
+
+* Publications (see pubs plan above)
+   * General manuscript (15 Dec)
+   * DateLife ms plan (15 Nov)
+   * PhyloViz interop plan (1 Dec)
+   * Educational uses plan (15 Dec)
+
+* Dev targets for general phylotastic paper
+   * Mobile app to use list server, making lists accessible on portal
+   * UI testing and improvements to portal
+   * Portal saves tree viz annotations and modifications internally 
+   * Soft release up to 50 people
+* DateLife: methods to implement
+   * Average consensus trees
+   * Interface with rest of phylotastic
 
 ## Milestones for Q3 2016
 * admin
