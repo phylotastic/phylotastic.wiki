@@ -1,3 +1,6 @@
+## project feature comparison
+* [[FeatureComparison/FeatureList]]
+
 ## Generalized Web UI
 * Overview: A multi-purpose web tool for getting trees. 
 * Personnel: Van, Dail, Arlin, Enrico
