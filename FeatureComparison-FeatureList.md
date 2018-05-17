@@ -8,3 +8,6 @@ Features to consider.  This can be stated in terms of a question.
    * toolbox API (list languages)
    * command-driven app
    * mobile app
+* types of inputs 
+* types of outputs
+* use-cases
