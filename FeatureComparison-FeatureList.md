@@ -3,7 +3,8 @@ Features to consider.  This can be stated in terms of a question.
    * URL
    * usage restrictions
    * support for user accounts
-   * ultimate sources of phylogenetic information 
+   * ultimate sources of phylogenetic information [ENRICO: what is the ultimate sources?]
+   * Portal as one entry point for all features of the project (including services, planning systems, NLP generation)
 * interfaces to get trees from this project
    * browser-based GUI
    * web-services API
