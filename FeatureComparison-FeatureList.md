@@ -20,4 +20,5 @@ Features to consider.  This can be stated in terms of a question.
    * species tree 
    * metadata
    * branch lengths
+   * export LaTeX workflow description and data
 
